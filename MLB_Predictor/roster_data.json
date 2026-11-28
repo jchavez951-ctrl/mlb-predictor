@@ -82,22 +82,6 @@
         "PA": 549
       },
       {
-        "Player": "Tim Tawa",
-        "PlayerID": 694374,
-        "Pos": "1B",
-        "Bats": "R",
-        "BB_RATE": 0.077,
-        "K_RATE": 0.239,
-        "HR_PA_RATE": 0.031,
-        "BABIP": 0.294,
-        "1B_H_RATE": 0.67,
-        "2B_H_RATE": 0.17,
-        "3B_H_RATE": 0.01,
-        "HR_H_RATE": 0.15,
-        "SPD": 55,
-        "PA": 351
-      },
-      {
         "Player": "Lars Nootbaar",
         "PlayerID": 663457,
         "Pos": "LF",
@@ -112,6 +96,22 @@
         "HR_H_RATE": 0.12,
         "SPD": 55,
         "PA": 334
+      },
+      {
+        "Player": "Henry Davis",
+        "PlayerID": 680779,
+        "Pos": "C",
+        "Bats": "R",
+        "BB_RATE": 0.094,
+        "K_RATE": 0.211,
+        "HR_PA_RATE": 0.034,
+        "BABIP": 0.186,
+        "1B_H_RATE": 0.64,
+        "2B_H_RATE": 0.14,
+        "3B_H_RATE": 0.0,
+        "HR_H_RATE": 0.23,
+        "SPD": 55,
+        "PA": 298
       },
       {
         "Player": "Ryan Waldschmidt",
@@ -2518,6 +2518,21 @@
     ],
     "pitching": [
       {
+        "Player": "David Peterson",
+        "PlayerID": 656849,
+        "Pos": "P",
+        "Role": "SP",
+        "Throws": "L",
+        "BB_ALLOWED_RATE": 0.098,
+        "K_ALLOWED_RATE": 0.207,
+        "HR_PA_ALLOWED_RATE": 0.023,
+        "BABIP_ALLOWED": 0.318,
+        "OAVG": 0.263,
+        "IP": "148.3",
+        "ERA": 4.79,
+        "Fatigue": 0.0
+      },
+      {
         "Player": "Davis Martin",
         "PlayerID": 663436,
         "Pos": "P",
@@ -2575,21 +2590,6 @@
         "OAVG": 0.263,
         "IP": "64.0",
         "ERA": 6.33,
-        "Fatigue": 0.0
-      },
-      {
-        "Player": "Mason Adams",
-        "PlayerID": 690279,
-        "Pos": "P",
-        "Role": "SP",
-        "Throws": "R",
-        "BB_ALLOWED_RATE": 0.097,
-        "K_ALLOWED_RATE": 0.25,
-        "HR_PA_ALLOWED_RATE": 0.048,
-        "BABIP_ALLOWED": 0.333,
-        "OAVG": 0.277,
-        "IP": "29.0",
-        "ERA": 4.03,
         "Fatigue": 0.0
       },
       {
@@ -5008,6 +5008,21 @@
         "Fatigue": 0.0
       },
       {
+        "Player": "Kevin Ginkel",
+        "PlayerID": 656464,
+        "Pos": "P",
+        "Role": "RP",
+        "Throws": "R",
+        "BB_ALLOWED_RATE": 0.062,
+        "K_ALLOWED_RATE": 0.262,
+        "HR_PA_ALLOWED_RATE": 0.033,
+        "BABIP_ALLOWED": 0.282,
+        "OAVG": 0.229,
+        "IP": "67.7",
+        "ERA": 4.12,
+        "Fatigue": 0.0
+      },
+      {
         "Player": "Tommy Nance",
         "PlayerID": 667297,
         "Pos": "P",
@@ -5050,21 +5065,6 @@
         "OAVG": 0.221,
         "IP": "51.0",
         "ERA": 3.71,
-        "Fatigue": 0.0
-      },
-      {
-        "Player": "Kendry Rojas",
-        "PlayerID": 696070,
-        "Pos": "P",
-        "Role": "RP",
-        "Throws": "L",
-        "BB_ALLOWED_RATE": 0.169,
-        "K_ALLOWED_RATE": 0.262,
-        "HR_PA_ALLOWED_RATE": 0.015,
-        "BABIP_ALLOWED": 0.292,
-        "OAVG": 0.213,
-        "IP": "29.7",
-        "ERA": 3.34,
         "Fatigue": 0.0
       }
     ]
@@ -6369,6 +6369,22 @@
         "PA": 362
       },
       {
+        "Player": "Tim Tawa",
+        "PlayerID": 694374,
+        "Pos": "1B",
+        "Bats": "R",
+        "BB_RATE": 0.077,
+        "K_RATE": 0.239,
+        "HR_PA_RATE": 0.031,
+        "BABIP": 0.294,
+        "1B_H_RATE": 0.67,
+        "2B_H_RATE": 0.17,
+        "3B_H_RATE": 0.01,
+        "HR_H_RATE": 0.15,
+        "SPD": 55,
+        "PA": 351
+      },
+      {
         "Player": "Konnor Griffin",
         "PlayerID": 804606,
         "Pos": "SS",
@@ -6383,22 +6399,6 @@
         "HR_H_RATE": 0.07,
         "SPD": 55,
         "PA": 339
-      },
-      {
-        "Player": "Henry Davis",
-        "PlayerID": 680779,
-        "Pos": "C",
-        "Bats": "R",
-        "BB_RATE": 0.094,
-        "K_RATE": 0.211,
-        "HR_PA_RATE": 0.034,
-        "BABIP": 0.186,
-        "1B_H_RATE": 0.64,
-        "2B_H_RATE": 0.14,
-        "3B_H_RATE": 0.0,
-        "HR_H_RATE": 0.23,
-        "SPD": 55,
-        "PA": 298
       }
     ],
     "pitching": [
