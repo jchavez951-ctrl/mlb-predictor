@@ -366,6 +366,22 @@
         "PA": 621
       },
       {
+        "Player": "Mauricio Dub\u00f3n",
+        "PlayerID": 643289,
+        "Pos": "LF",
+        "Bats": "R",
+        "BB_RATE": 0.057,
+        "K_RATE": 0.118,
+        "HR_PA_RATE": 0.019,
+        "BABIP": 0.3,
+        "1B_H_RATE": 0.73,
+        "2B_H_RATE": 0.18,
+        "3B_H_RATE": 0.02,
+        "HR_H_RATE": 0.08,
+        "SPD": 55,
+        "PA": 619
+      },
+      {
         "Player": "Drake Baldwin",
         "PlayerID": 686948,
         "Pos": "C",
@@ -428,22 +444,6 @@
         "HR_H_RATE": 0.04,
         "SPD": 55,
         "PA": 124
-      },
-      {
-        "Player": "Sean Murphy",
-        "PlayerID": 669221,
-        "Pos": "C",
-        "Bats": "R",
-        "BB_RATE": 0.091,
-        "K_RATE": 0.306,
-        "HR_PA_RATE": 0.025,
-        "BABIP": 0.243,
-        "1B_H_RATE": 0.65,
-        "2B_H_RATE": 0.2,
-        "3B_H_RATE": 0.0,
-        "HR_H_RATE": 0.15,
-        "SPD": 55,
-        "PA": 121
       }
     ],
     "pitching": [
@@ -493,6 +493,21 @@
         "Fatigue": 0.0
       },
       {
+        "Player": "Tyler Mahle",
+        "PlayerID": 641816,
+        "Pos": "P",
+        "Role": "SP",
+        "Throws": "R",
+        "BB_ALLOWED_RATE": 0.075,
+        "K_ALLOWED_RATE": 0.223,
+        "HR_PA_ALLOWED_RATE": 0.033,
+        "BABIP_ALLOWED": 0.287,
+        "OAVG": 0.243,
+        "IP": "149.0",
+        "ERA": 3.99,
+        "Fatigue": 0.0
+      },
+      {
         "Player": "JR Ritchie",
         "PlayerID": 702275,
         "Pos": "P",
@@ -505,21 +520,6 @@
         "OAVG": 0.23,
         "IP": "73.3",
         "ERA": 4.91,
-        "Fatigue": 0.0
-      },
-      {
-        "Player": "Spencer Strider",
-        "PlayerID": 675911,
-        "Pos": "P",
-        "Role": "SP",
-        "Throws": "R",
-        "BB_ALLOWED_RATE": 0.121,
-        "K_ALLOWED_RATE": 0.279,
-        "HR_PA_ALLOWED_RATE": 0.055,
-        "BABIP_ALLOWED": 0.267,
-        "OAVG": 0.228,
-        "IP": "39.0",
-        "ERA": 5.31,
         "Fatigue": 0.0
       },
       {
@@ -2263,6 +2263,21 @@
         "Fatigue": 0.0
       },
       {
+        "Player": "Foster Griffin",
+        "PlayerID": 656492,
+        "Pos": "P",
+        "Role": "SP",
+        "Throws": "L",
+        "BB_ALLOWED_RATE": 0.062,
+        "K_ALLOWED_RATE": 0.219,
+        "HR_PA_ALLOWED_RATE": 0.032,
+        "BABIP_ALLOWED": 0.285,
+        "OAVG": 0.243,
+        "IP": "172.7",
+        "ERA": 3.6,
+        "Fatigue": 0.0
+      },
+      {
         "Player": "Joey Cantillo",
         "PlayerID": 676282,
         "Pos": "P",
@@ -2275,21 +2290,6 @@
         "OAVG": 0.239,
         "IP": "159.0",
         "ERA": 3.62,
-        "Fatigue": 0.0
-      },
-      {
-        "Player": "Slade Cecconi",
-        "PlayerID": 677944,
-        "Pos": "P",
-        "Role": "SP",
-        "Throws": "R",
-        "BB_ALLOWED_RATE": 0.074,
-        "K_ALLOWED_RATE": 0.188,
-        "HR_PA_ALLOWED_RATE": 0.036,
-        "BABIP_ALLOWED": 0.31,
-        "OAVG": 0.274,
-        "IP": "121.0",
-        "ERA": 4.91,
         "Fatigue": 0.0
       },
       {
