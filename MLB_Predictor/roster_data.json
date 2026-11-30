@@ -1600,23 +1600,38 @@
         "PA": 365
       },
       {
-        "Player": "Luisangel Acu\u00f1a",
-        "PlayerID": 682668,
-        "Pos": "SS",
+        "Player": "Tyrone Taylor",
+        "PlayerID": 621438,
+        "Pos": "LF",
         "Bats": "R",
-        "BB_RATE": 0.04,
-        "K_RATE": 0.196,
-        "HR_PA_RATE": 0.009,
-        "BABIP": 0.28,
-        "1B_H_RATE": 0.88,
-        "2B_H_RATE": 0.08,
+        "BB_RATE": 0.058,
+        "K_RATE": 0.17,
+        "HR_PA_RATE": 0.046,
+        "BABIP": 0.299,
+        "1B_H_RATE": 0.56,
+        "2B_H_RATE": 0.26,
         "3B_H_RATE": 0.0,
-        "HR_H_RATE": 0.04,
+        "HR_H_RATE": 0.18,
         "SPD": 55,
-        "PA": 224
+        "PA": 241
       }
     ],
     "pitching": [
+      {
+        "Player": "Nick Martinez",
+        "PlayerID": 607259,
+        "Pos": "P",
+        "Role": "SP",
+        "Throws": "R",
+        "BB_ALLOWED_RATE": 0.036,
+        "K_ALLOWED_RATE": 0.151,
+        "HR_PA_ALLOWED_RATE": 0.03,
+        "BABIP_ALLOWED": 0.264,
+        "OAVG": 0.246,
+        "IP": "180.0",
+        "ERA": 3.1,
+        "Fatigue": 0.0
+      },
       {
         "Player": "Sean Burke",
         "PlayerID": 680732,
@@ -1675,21 +1690,6 @@
         "OAVG": 0.232,
         "IP": "74.3",
         "ERA": 5.57,
-        "Fatigue": 0.0
-      },
-      {
-        "Player": "David Sandlin",
-        "PlayerID": 689818,
-        "Pos": "P",
-        "Role": "SP",
-        "Throws": "R",
-        "BB_ALLOWED_RATE": 0.078,
-        "K_ALLOWED_RATE": 0.24,
-        "HR_PA_ALLOWED_RATE": 0.042,
-        "BABIP_ALLOWED": 0.271,
-        "OAVG": 0.234,
-        "IP": "40.3",
-        "ERA": 5.58,
         "Fatigue": 0.0
       },
       {
@@ -2578,18 +2578,18 @@
         "Fatigue": 0.0
       },
       {
-        "Player": "Gabriel Hughes",
-        "PlayerID": 687312,
+        "Player": "Patrick Sandoval",
+        "PlayerID": 663776,
         "Pos": "P",
         "Role": "SP",
-        "Throws": "R",
-        "BB_ALLOWED_RATE": 0.085,
-        "K_ALLOWED_RATE": 0.198,
-        "HR_PA_ALLOWED_RATE": 0.025,
-        "BABIP_ALLOWED": 0.311,
-        "OAVG": 0.263,
-        "IP": "64.0",
-        "ERA": 6.33,
+        "Throws": "L",
+        "BB_ALLOWED_RATE": 0.1,
+        "K_ALLOWED_RATE": 0.227,
+        "HR_PA_ALLOWED_RATE": 0.022,
+        "BABIP_ALLOWED": 0.378,
+        "OAVG": 0.298,
+        "IP": "70.3",
+        "ERA": 5.12,
         "Fatigue": 0.0
       },
       {
@@ -8030,6 +8030,22 @@
         "PA": 597
       },
       {
+        "Player": "Cedric Mullins",
+        "PlayerID": 656775,
+        "Pos": "CF",
+        "Bats": "L",
+        "BB_RATE": 0.086,
+        "K_RATE": 0.193,
+        "HR_PA_RATE": 0.03,
+        "BABIP": 0.229,
+        "1B_H_RATE": 0.69,
+        "2B_H_RATE": 0.11,
+        "3B_H_RATE": 0.03,
+        "HR_H_RATE": 0.17,
+        "SPD": 55,
+        "PA": 502
+      },
+      {
         "Player": "Wyatt Langford",
         "PlayerID": 694671,
         "Pos": "LF",
@@ -8094,36 +8110,20 @@
         "PA": 436
       },
       {
-        "Player": "Logan O'Hoppe",
-        "PlayerID": 681351,
-        "Pos": "DH",
-        "Bats": "R",
-        "BB_RATE": 0.062,
-        "K_RATE": 0.245,
-        "HR_PA_RATE": 0.015,
-        "BABIP": 0.283,
-        "1B_H_RATE": 0.76,
-        "2B_H_RATE": 0.16,
-        "3B_H_RATE": 0.0,
-        "HR_H_RATE": 0.07,
-        "SPD": 55,
-        "PA": 274
-      },
-      {
-        "Player": "Justin Foscue",
-        "PlayerID": 679822,
-        "Pos": "2B",
-        "Bats": "R",
-        "BB_RATE": 0.069,
-        "K_RATE": 0.251,
-        "HR_PA_RATE": 0.045,
-        "BABIP": 0.329,
-        "1B_H_RATE": 0.59,
-        "2B_H_RATE": 0.21,
+        "Player": "Luke Raley",
+        "PlayerID": 670042,
+        "Pos": "RF",
+        "Bats": "L",
+        "BB_RATE": 0.052,
+        "K_RATE": 0.324,
+        "HR_PA_RATE": 0.052,
+        "BABIP": 0.286,
+        "1B_H_RATE": 0.58,
+        "2B_H_RATE": 0.15,
         "3B_H_RATE": 0.02,
-        "HR_H_RATE": 0.18,
+        "HR_H_RATE": 0.25,
         "SPD": 55,
-        "PA": 247
+        "PA": 287
       }
     ],
     "pitching": [
@@ -8330,6 +8330,22 @@
         "PA": 609
       },
       {
+        "Player": "Jazz Chisholm Jr.",
+        "PlayerID": 665862,
+        "Pos": "2B",
+        "Bats": "L",
+        "BB_RATE": 0.105,
+        "K_RATE": 0.295,
+        "HR_PA_RATE": 0.036,
+        "BABIP": 0.305,
+        "1B_H_RATE": 0.65,
+        "2B_H_RATE": 0.15,
+        "3B_H_RATE": 0.03,
+        "HR_H_RATE": 0.17,
+        "SPD": 55,
+        "PA": 532
+      },
+      {
         "Player": "Andr\u00e9s Gim\u00e9nez",
         "PlayerID": 665926,
         "Pos": "SS",
@@ -8408,22 +8424,6 @@
         "HR_H_RATE": 0.14,
         "SPD": 55,
         "PA": 243
-      },
-      {
-        "Player": "Brett Bateman",
-        "PlayerID": 703520,
-        "Pos": "CF",
-        "Bats": "L",
-        "BB_RATE": 0.099,
-        "K_RATE": 0.193,
-        "HR_PA_RATE": 0.011,
-        "BABIP": 0.413,
-        "1B_H_RATE": 0.81,
-        "2B_H_RATE": 0.13,
-        "3B_H_RATE": 0.02,
-        "HR_H_RATE": 0.04,
-        "SPD": 55,
-        "PA": 181
       }
     ],
     "pitching": [
@@ -8518,6 +8518,21 @@
         "Fatigue": 0.0
       },
       {
+        "Player": "Adrian Morejon",
+        "PlayerID": 670970,
+        "Pos": "P",
+        "Role": "RP",
+        "Throws": "L",
+        "BB_ALLOWED_RATE": 0.08,
+        "K_ALLOWED_RATE": 0.304,
+        "HR_PA_ALLOWED_RATE": 0.011,
+        "BABIP_ALLOWED": 0.286,
+        "OAVG": 0.201,
+        "IP": "86.0",
+        "ERA": 2.83,
+        "Fatigue": 0.0
+      },
+      {
         "Player": "Braydon Fisher",
         "PlayerID": 680755,
         "Pos": "P",
@@ -8545,21 +8560,6 @@
         "OAVG": 0.224,
         "IP": "71.0",
         "ERA": 1.77,
-        "Fatigue": 0.0
-      },
-      {
-        "Player": "Mason Fluharty",
-        "PlayerID": 689254,
-        "Pos": "P",
-        "Role": "RP",
-        "Throws": "L",
-        "BB_ALLOWED_RATE": 0.106,
-        "K_ALLOWED_RATE": 0.247,
-        "HR_PA_ALLOWED_RATE": 0.023,
-        "BABIP_ALLOWED": 0.268,
-        "OAVG": 0.213,
-        "IP": "62.7",
-        "ERA": 3.3,
         "Fatigue": 0.0
       }
     ]
