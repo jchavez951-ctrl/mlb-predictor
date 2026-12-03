@@ -7663,18 +7663,18 @@
         "Fatigue": 0.0
       },
       {
-        "Player": "Riley O'Brien",
-        "PlayerID": 676617,
+        "Player": "Pete Fairbanks",
+        "PlayerID": 664126,
         "Pos": "P",
         "Role": "Closer",
         "Throws": "R",
-        "BB_ALLOWED_RATE": 0.105,
-        "K_ALLOWED_RATE": 0.232,
-        "HR_PA_ALLOWED_RATE": 0.018,
-        "BABIP_ALLOWED": 0.27,
-        "OAVG": 0.215,
-        "IP": "64.0",
-        "ERA": 4.08,
+        "BB_ALLOWED_RATE": 0.115,
+        "K_ALLOWED_RATE": 0.311,
+        "HR_PA_ALLOWED_RATE": 0.044,
+        "BABIP_ALLOWED": 0.278,
+        "OAVG": 0.216,
+        "IP": "41.3",
+        "ERA": 6.31,
         "Fatigue": 0.0
       },
       {
