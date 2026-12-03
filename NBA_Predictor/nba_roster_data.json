@@ -2,7 +2,7 @@
   "meta": {
     "source": "espn",
     "season": "2026-27",
-    "generated_at": "2026-12-02T07:56:19.125555+00:00",
+    "generated_at": "2026-12-03T12:32:59.996546+00:00",
     "team_count": 30,
     "player_count": 531,
     "failed_teams": [],
@@ -152,7 +152,7 @@
         "weight_lb": 255.0,
         "age": 31,
         "experience": 6,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "2490149",
@@ -988,7 +988,7 @@
         "weight_lb": 220.0,
         "age": 23,
         "experience": 4,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4432822",
@@ -1146,7 +1146,7 @@
         "weight_lb": 220.0,
         "age": 37,
         "experience": 18,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "2995706",
@@ -1276,7 +1276,7 @@
         "jersey": "20",
         "height_in": 78.0,
         "weight_lb": 215.0,
-        "age": 23,
+        "age": 24,
         "experience": 3,
         "status": "active"
       },
@@ -1508,7 +1508,7 @@
         "weight_lb": 195.0,
         "age": 26,
         "experience": 4,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4278078",
@@ -1546,7 +1546,7 @@
         "weight_lb": 220.0,
         "age": 25,
         "experience": 5,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4698719",
@@ -1812,7 +1812,7 @@
         "weight_lb": 198.0,
         "age": 28,
         "experience": 9,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "5107199",
@@ -1908,7 +1908,7 @@
         "weight_lb": 210.0,
         "age": 27,
         "experience": 7,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "3157465",
@@ -2100,7 +2100,7 @@
         "jersey": "0",
         "height_in": 74.0,
         "weight_lb": 195.0,
-        "age": 33,
+        "age": 34,
         "experience": 11,
         "status": "active"
       },
@@ -2224,7 +2224,7 @@
         "weight_lb": 220.0,
         "age": 25,
         "experience": 3,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3202",
@@ -2368,7 +2368,7 @@
         "weight_lb": 197.0,
         "age": 32,
         "experience": 11,
-        "status": "out"
+        "status": "day-to-day"
       }
     ],
     "IND": [
@@ -2430,7 +2430,7 @@
         "weight_lb": 173.0,
         "age": 28,
         "experience": 5,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "2530530",
@@ -2442,7 +2442,7 @@
         "weight_lb": 190.0,
         "age": 34,
         "experience": 12,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "2580365",
@@ -2636,7 +2636,7 @@
         "weight_lb": 192.0,
         "age": 26,
         "experience": 8,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4066648",
@@ -2648,7 +2648,7 @@
         "weight_lb": 230.0,
         "age": 28,
         "experience": 8,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3913176",
@@ -2660,7 +2660,7 @@
         "weight_lb": 190.0,
         "age": 29,
         "experience": 11,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4432170",
@@ -3072,7 +3072,7 @@
         "weight_lb": 305.0,
         "age": 24,
         "experience": 3,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "2991070",
@@ -3556,7 +3556,7 @@
         "weight_lb": 230.0,
         "age": 25,
         "experience": 4,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4697268",
@@ -3640,7 +3640,7 @@
         "weight_lb": 195.0,
         "age": 28,
         "experience": 2,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4277922",
@@ -3798,7 +3798,7 @@
         "weight_lb": 258.0,
         "age": 34,
         "experience": 14,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4592492",
@@ -3920,7 +3920,7 @@
         "weight_lb": 250.0,
         "age": 22,
         "experience": 0,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5144091",
@@ -3935,6 +3935,18 @@
         "status": "active"
       },
       {
+        "espn_id": "4437244",
+        "name": "Jalen Green",
+        "short_name": "J. Green",
+        "position": "G",
+        "jersey": "",
+        "height_in": 76.0,
+        "weight_lb": 186.0,
+        "age": 24,
+        "experience": 6,
+        "status": "day-to-day"
+      },
+      {
         "espn_id": "5170947",
         "name": "AJ Johnson",
         "short_name": "A. Johnson",
@@ -3942,7 +3954,7 @@
         "jersey": "14",
         "height_in": 77.0,
         "weight_lb": 160.0,
-        "age": 21,
+        "age": 22,
         "experience": 3,
         "status": "active"
       },
@@ -4016,7 +4028,7 @@
         "weight_lb": 235.0,
         "age": 22,
         "experience": 3,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4397688",
@@ -4028,19 +4040,7 @@
         "weight_lb": 206.0,
         "age": 26,
         "experience": 6,
-        "status": "day-to-day"
-      },
-      {
-        "espn_id": "3907497",
-        "name": "Dejounte Murray",
-        "short_name": "D. Murray",
-        "position": "G",
-        "jersey": "5",
-        "height_in": 76.0,
-        "weight_lb": 180.0,
-        "age": 30,
-        "experience": 10,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "4703115",
@@ -4186,7 +4186,7 @@
         "weight_lb": 194.0,
         "age": 34,
         "experience": 13,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5211983",
@@ -4234,7 +4234,7 @@
         "weight_lb": 215.0,
         "age": 31,
         "experience": 10,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "4897943",
@@ -4306,7 +4306,7 @@
         "weight_lb": 248.0,
         "age": 31,
         "experience": 12,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4432808",
@@ -4440,7 +4440,7 @@
         "weight_lb": 190.0,
         "age": 24,
         "experience": 3,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4432185",
@@ -4534,7 +4534,7 @@
         "jersey": "34",
         "height_in": 79.0,
         "weight_lb": 210.0,
-        "age": 31,
+        "age": 32,
         "experience": 9,
         "status": "active"
       }
@@ -4768,7 +4768,7 @@
         "weight_lb": 238.0,
         "age": 23,
         "experience": 5,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5105637",
@@ -4840,7 +4840,7 @@
         "weight_lb": 270.0,
         "age": 32,
         "experience": 11,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3904625",
@@ -4876,7 +4876,7 @@
         "weight_lb": 250.0,
         "age": 41,
         "experience": 24,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4433144",
@@ -5061,18 +5061,6 @@
         "status": "active"
       },
       {
-        "espn_id": "4437244",
-        "name": "Jalen Green",
-        "short_name": "J. Green",
-        "position": "G",
-        "jersey": "4",
-        "height_in": 76.0,
-        "weight_lb": 186.0,
-        "age": 24,
-        "experience": 6,
-        "status": "active"
-      },
-      {
         "espn_id": "4601023",
         "name": "Oso Ighodaro",
         "short_name": "O. Ighodaro",
@@ -5107,6 +5095,18 @@
         "age": 20,
         "experience": 2,
         "status": "active"
+      },
+      {
+        "espn_id": "3907497",
+        "name": "Dejounte Murray",
+        "short_name": "D. Murray",
+        "position": "G",
+        "jersey": "",
+        "height_in": 76.0,
+        "weight_lb": 180.0,
+        "age": 30,
+        "experience": 10,
+        "status": "out"
       },
       {
         "espn_id": "5041953",
@@ -5360,7 +5360,7 @@
         "weight_lb": 249.0,
         "age": 29,
         "experience": 9,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4706557",
@@ -5432,7 +5432,7 @@
         "jersey": "15",
         "height_in": 79.0,
         "weight_lb": 221.0,
-        "age": 28,
+        "age": 29,
         "experience": 8,
         "status": "active"
       },
@@ -5640,7 +5640,7 @@
         "weight_lb": 220.0,
         "age": 22,
         "experience": 3,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4592479",
@@ -5652,7 +5652,7 @@
         "weight_lb": 215.0,
         "age": 25,
         "experience": 5,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4066259",
@@ -5822,7 +5822,7 @@
         "weight_lb": 237.0,
         "age": 25,
         "experience": 6,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4395625",
@@ -5894,7 +5894,7 @@
         "weight_lb": 245.0,
         "age": 26,
         "experience": 4,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "6450",
@@ -5942,7 +5942,7 @@
         "weight_lb": 245.0,
         "age": 21,
         "experience": 2,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3134908",
@@ -5966,7 +5966,7 @@
         "weight_lb": 190.0,
         "age": 27,
         "experience": 7,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4432241",
