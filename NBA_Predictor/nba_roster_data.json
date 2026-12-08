@@ -2,9 +2,9 @@
   "meta": {
     "source": "espn",
     "season": "2026-27",
-    "generated_at": "2026-12-07T23:47:45.396491+00:00",
+    "generated_at": "2026-12-08T21:55:46.080880+00:00",
     "team_count": 30,
-    "player_count": 530,
+    "player_count": 531,
     "failed_teams": [],
     "id_namespace": "espn_athlete_id"
   },
@@ -940,7 +940,7 @@
         "weight_lb": 216.0,
         "age": 24,
         "experience": 6,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4683750",
@@ -2102,7 +2102,7 @@
         "weight_lb": 195.0,
         "age": 34,
         "experience": 11,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4709138",
@@ -2392,7 +2392,7 @@
         "jersey": "12",
         "height_in": 80.0,
         "weight_lb": 200.0,
-        "age": 21,
+        "age": 22,
         "experience": 3,
         "status": "out"
       },
@@ -2842,7 +2842,7 @@
         "weight_lb": 230.0,
         "age": 27,
         "experience": 9,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4397014",
@@ -2974,7 +2974,7 @@
         "weight_lb": 197.0,
         "age": 28,
         "experience": 6,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4277811",
@@ -3120,7 +3120,7 @@
         "weight_lb": 195.0,
         "age": 29,
         "experience": 8,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "5231919",
@@ -3290,7 +3290,7 @@
         "weight_lb": 243.0,
         "age": 32,
         "experience": 14,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5107157",
@@ -3458,7 +3458,7 @@
         "weight_lb": 220.0,
         "age": 36,
         "experience": 16,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3059319",
@@ -3992,7 +3992,7 @@
         "weight_lb": 210.0,
         "age": 24,
         "experience": 5,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4997538",
@@ -4004,7 +4004,7 @@
         "weight_lb": 231.0,
         "age": 25,
         "experience": 3,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4576086",
@@ -5724,7 +5724,7 @@
         "weight_lb": 270.0,
         "age": 31,
         "experience": 10,
-        "status": "active"
+        "status": "out"
       },
       {
         "espn_id": "3134916",
@@ -6390,6 +6390,18 @@
         "weight_lb": 205.0,
         "age": 21,
         "experience": 3,
+        "status": "active"
+      },
+      {
+        "espn_id": "5106708",
+        "name": "John Ukomadu",
+        "short_name": "J. Ukomadu",
+        "position": "F",
+        "jersey": "14",
+        "height_in": 79.0,
+        "weight_lb": 195.0,
+        "age": 25,
+        "experience": 2,
         "status": "active"
       },
       {
