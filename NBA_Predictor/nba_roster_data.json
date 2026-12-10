@@ -2,9 +2,9 @@
   "meta": {
     "source": "espn",
     "season": "2026-27",
-    "generated_at": "2026-12-08T21:55:46.080880+00:00",
+    "generated_at": "2026-12-10T00:51:48.062543+00:00",
     "team_count": 30,
-    "player_count": 531,
+    "player_count": 529,
     "failed_teams": [],
     "id_namespace": "espn_athlete_id"
   },
@@ -320,7 +320,7 @@
         "jersey": "30",
         "height_in": 80.0,
         "weight_lb": 221.0,
-        "age": 28,
+        "age": 29,
         "experience": 6,
         "status": "active"
       },
@@ -1012,7 +1012,7 @@
         "weight_lb": 215.0,
         "age": 33,
         "experience": 12,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "4593049",
@@ -1173,18 +1173,6 @@
         "status": "active"
       },
       {
-        "espn_id": "5177362",
-        "name": "Riley Minix",
-        "short_name": "R. Minix",
-        "position": "F",
-        "jersey": "12",
-        "height_in": 79.0,
-        "weight_lb": 230.0,
-        "age": 26,
-        "experience": 3,
-        "status": "active"
-      },
-      {
         "espn_id": "3908809",
         "name": "Donovan Mitchell",
         "short_name": "D. Mitchell",
@@ -1230,7 +1218,7 @@
         "weight_lb": 180.0,
         "age": 26,
         "experience": 4,
-        "status": "active"
+        "status": "out"
       },
       {
         "espn_id": "5023693",
@@ -1364,7 +1352,7 @@
         "weight_lb": 195.0,
         "age": 23,
         "experience": 2,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5279129",
@@ -1484,7 +1472,7 @@
         "weight_lb": 205.0,
         "age": 31,
         "experience": 8,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "5211175",
@@ -1508,7 +1496,7 @@
         "weight_lb": 195.0,
         "age": 26,
         "experience": 4,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4278078",
@@ -1520,7 +1508,7 @@
         "weight_lb": 230.0,
         "age": 28,
         "experience": 8,
-        "status": "active"
+        "status": "day-to-day"
       }
     ],
     "DEN": [
@@ -1678,7 +1666,7 @@
         "weight_lb": 215.0,
         "age": 29,
         "experience": 10,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4433629",
@@ -1776,7 +1764,7 @@
         "weight_lb": 205.0,
         "age": 33,
         "experience": 8,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "4397449",
@@ -1908,7 +1896,7 @@
         "weight_lb": 210.0,
         "age": 27,
         "experience": 7,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "3157465",
@@ -2488,7 +2476,7 @@
         "jersey": "10",
         "height_in": 80.0,
         "weight_lb": 203.0,
-        "age": 30,
+        "age": 31,
         "experience": 12,
         "status": "active"
       },
@@ -3060,7 +3048,7 @@
         "weight_lb": 206.0,
         "age": 23,
         "experience": 2,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4600663",
@@ -3120,7 +3108,7 @@
         "weight_lb": 195.0,
         "age": 29,
         "experience": 8,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5231919",
@@ -3180,7 +3168,7 @@
         "weight_lb": 170.0,
         "age": 26,
         "experience": 5,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "4593016",
@@ -3324,7 +3312,7 @@
         "jersey": "0",
         "height_in": 79.0,
         "weight_lb": 220.0,
-        "age": 30,
+        "age": 31,
         "experience": 5,
         "status": "active"
       },
@@ -4780,7 +4768,7 @@
         "weight_lb": 239.0,
         "age": 23,
         "experience": 3,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3917376",
@@ -5106,7 +5094,7 @@
         "weight_lb": 180.0,
         "age": 30,
         "experience": 10,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "5041953",
@@ -5264,7 +5252,7 @@
         "weight_lb": 220.0,
         "age": 36,
         "experience": 18,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "4703889",
@@ -5676,7 +5664,7 @@
         "weight_lb": 220.0,
         "age": 20,
         "experience": 2,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "6440",
@@ -5700,7 +5688,7 @@
         "weight_lb": 215.0,
         "age": 27,
         "experience": 8,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4713010",
@@ -5724,7 +5712,7 @@
         "weight_lb": 270.0,
         "age": 31,
         "experience": 10,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3134916",
@@ -6222,18 +6210,6 @@
         "weight_lb": 252.0,
         "age": 28,
         "experience": 9,
-        "status": "day-to-day"
-      },
-      {
-        "espn_id": "4432187",
-        "name": "Reece Beekman",
-        "short_name": "R. Beekman",
-        "position": "G",
-        "jersey": "26",
-        "height_in": 75.0,
-        "weight_lb": 190.0,
-        "age": 25,
-        "experience": 2,
         "status": "active"
       },
       {
