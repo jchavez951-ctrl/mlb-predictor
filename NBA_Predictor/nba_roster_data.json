@@ -2,7 +2,7 @@
   "meta": {
     "source": "espn",
     "season": "2026-27",
-    "generated_at": "2026-12-11T03:21:40.050708+00:00",
+    "generated_at": "2026-12-12T03:18:42.312112+00:00",
     "team_count": 30,
     "player_count": 529,
     "failed_teams": [],
@@ -519,18 +519,6 @@
         "status": "active"
       },
       {
-        "espn_id": "3907823",
-        "name": "Terance Mann",
-        "short_name": "T. Mann",
-        "position": "G",
-        "jersey": "14",
-        "height_in": 78.0,
-        "weight_lb": 215.0,
-        "age": 30,
-        "experience": 8,
-        "status": "active"
-      },
-      {
         "espn_id": "4687718",
         "name": "Josh Minott",
         "short_name": "J. Minott",
@@ -540,6 +528,18 @@
         "weight_lb": 205.0,
         "age": 24,
         "experience": 5,
+        "status": "active"
+      },
+      {
+        "espn_id": "4397688",
+        "name": "Trey Murphy III",
+        "short_name": "T. Murphy III",
+        "position": "F",
+        "jersey": "25",
+        "height_in": 80.0,
+        "weight_lb": 206.0,
+        "age": 26,
+        "experience": 6,
         "status": "active"
       },
       {
@@ -555,14 +555,14 @@
         "status": "day-to-day"
       },
       {
-        "espn_id": "4278104",
-        "name": "Michael Porter Jr.",
-        "short_name": "M. Porter Jr.",
-        "position": "F",
-        "jersey": "17",
-        "height_in": 82.0,
-        "weight_lb": 218.0,
-        "age": 28,
+        "espn_id": "4277956",
+        "name": "Jordan Poole",
+        "short_name": "J. Poole",
+        "position": "G",
+        "jersey": "3",
+        "height_in": 76.0,
+        "weight_lb": 194.0,
+        "age": 27,
         "experience": 8,
         "status": "active"
       },
@@ -1218,7 +1218,7 @@
         "weight_lb": 180.0,
         "age": 26,
         "experience": 4,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5023693",
@@ -1242,7 +1242,7 @@
         "weight_lb": 190.0,
         "age": 20,
         "experience": 0,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5106268",
@@ -1764,7 +1764,7 @@
         "weight_lb": 205.0,
         "age": 33,
         "experience": 8,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4397449",
@@ -1896,7 +1896,7 @@
         "weight_lb": 210.0,
         "age": 27,
         "experience": 7,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3157465",
@@ -1946,7 +1946,7 @@
         "weight_lb": 230.0,
         "age": 26,
         "experience": 6,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "6430",
@@ -1994,7 +1994,7 @@
         "weight_lb": 230.0,
         "age": 36,
         "experience": 15,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3213",
@@ -2054,7 +2054,7 @@
         "weight_lb": 200.0,
         "age": 28,
         "experience": 9,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4432171",
@@ -2382,7 +2382,7 @@
         "weight_lb": 200.0,
         "age": 22,
         "experience": 3,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "4396993",
@@ -2830,7 +2830,7 @@
         "weight_lb": 230.0,
         "age": 27,
         "experience": 9,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4397014",
@@ -3072,7 +3072,7 @@
         "weight_lb": 213.0,
         "age": 32,
         "experience": 13,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "4684806",
@@ -3300,7 +3300,7 @@
         "jersey": "24",
         "height_in": 74.0,
         "weight_lb": 210.0,
-        "age": 22,
+        "age": 23,
         "experience": 0,
         "status": "active"
       },
@@ -3386,7 +3386,7 @@
         "weight_lb": 215.0,
         "age": 25,
         "experience": 3,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4278053",
@@ -3568,7 +3568,7 @@
         "weight_lb": 221.0,
         "age": 31,
         "experience": 10,
-        "status": "active"
+        "status": "out"
       },
       {
         "espn_id": "2991043",
@@ -3652,7 +3652,7 @@
         "weight_lb": 204.0,
         "age": 27,
         "experience": 9,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3133628",
@@ -3702,7 +3702,7 @@
         "weight_lb": 230.0,
         "age": 20,
         "experience": 2,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4433569",
@@ -3971,6 +3971,18 @@
         "status": "active"
       },
       {
+        "espn_id": "3907823",
+        "name": "Terance Mann",
+        "short_name": "T. Mann",
+        "position": "G",
+        "jersey": "",
+        "height_in": 78.0,
+        "weight_lb": 215.0,
+        "age": 30,
+        "experience": 8,
+        "status": "active"
+      },
+      {
         "espn_id": "4683634",
         "name": "Bennedict Mathurin",
         "short_name": "B. Mathurin",
@@ -4019,18 +4031,6 @@
         "status": "active"
       },
       {
-        "espn_id": "4397688",
-        "name": "Trey Murphy III",
-        "short_name": "T. Murphy III",
-        "position": "F",
-        "jersey": "25",
-        "height_in": 80.0,
-        "weight_lb": 206.0,
-        "age": 26,
-        "experience": 6,
-        "status": "active"
-      },
-      {
         "espn_id": "4703115",
         "name": "Jaron Pierre Jr.",
         "short_name": "J. Pierre Jr.",
@@ -4043,14 +4043,14 @@
         "status": "active"
       },
       {
-        "espn_id": "4277956",
-        "name": "Jordan Poole",
-        "short_name": "J. Poole",
-        "position": "G",
-        "jersey": "3",
-        "height_in": 76.0,
-        "weight_lb": 194.0,
-        "age": 27,
+        "espn_id": "4278104",
+        "name": "Michael Porter Jr.",
+        "short_name": "M. Porter Jr.",
+        "position": "F",
+        "jersey": "",
+        "height_in": 82.0,
+        "weight_lb": 218.0,
+        "age": 28,
         "experience": 8,
         "status": "active"
       },
@@ -4138,7 +4138,7 @@
         "weight_lb": 240.0,
         "age": 29,
         "experience": 10,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3147657",
@@ -4234,7 +4234,7 @@
         "weight_lb": 215.0,
         "age": 25,
         "experience": 3,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4433225",
@@ -4258,7 +4258,7 @@
         "weight_lb": 195.0,
         "age": 26,
         "experience": 6,
-        "status": "active"
+        "status": "out"
       },
       {
         "espn_id": "4838721",
@@ -4658,7 +4658,7 @@
         "weight_lb": 180.0,
         "age": 29,
         "experience": 2,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5107251",
@@ -5070,7 +5070,7 @@
         "weight_lb": 206.0,
         "age": 30,
         "experience": 10,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5203685",
@@ -5089,7 +5089,7 @@
         "name": "Dejounte Murray",
         "short_name": "D. Murray",
         "position": "G",
-        "jersey": "",
+        "jersey": "5",
         "height_in": 76.0,
         "weight_lb": 180.0,
         "age": 30,
@@ -5640,7 +5640,7 @@
         "weight_lb": 190.0,
         "age": 28,
         "experience": 10,
-        "status": "active"
+        "status": "out"
       },
       {
         "espn_id": "5107968",
@@ -5664,7 +5664,7 @@
         "weight_lb": 220.0,
         "age": 20,
         "experience": 2,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "6440",
@@ -5772,7 +5772,7 @@
         "weight_lb": 240.0,
         "age": 22,
         "experience": 4,
-        "status": "day-to-day"
+        "status": "active"
       }
     ],
     "TOR": [
@@ -6148,7 +6148,7 @@
         "weight_lb": 290.0,
         "age": 32,
         "experience": 13,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4065663",
