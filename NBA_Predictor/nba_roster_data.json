@@ -2,7 +2,7 @@
   "meta": {
     "source": "espn",
     "season": "2026-27",
-    "generated_at": "2026-12-23T17:13:19.695312+00:00",
+    "generated_at": "2026-12-24T17:14:24.847468+00:00",
     "team_count": 30,
     "player_count": 530,
     "failed_teams": [],
@@ -358,7 +358,7 @@
         "weight_lb": 260.0,
         "age": 27,
         "experience": 6,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4351852",
@@ -674,7 +674,7 @@
         "weight_lb": 198.0,
         "age": 31,
         "experience": 9,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5060701",
@@ -854,7 +854,7 @@
         "weight_lb": 195.0,
         "age": 26,
         "experience": 8,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4066218",
@@ -928,7 +928,7 @@
         "weight_lb": 206.0,
         "age": 20,
         "experience": 2,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "4871145",
@@ -1072,7 +1072,7 @@
         "weight_lb": 215.0,
         "age": 25,
         "experience": 7,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "5095151",
@@ -1266,7 +1266,7 @@
         "weight_lb": 215.0,
         "age": 24,
         "experience": 3,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "5106261",
@@ -1290,7 +1290,7 @@
         "weight_lb": 200.0,
         "age": 24,
         "experience": 5,
-        "status": "day-to-day"
+        "status": "active"
       }
     ],
     "DAL": [
@@ -1436,7 +1436,7 @@
         "weight_lb": 215.0,
         "age": 23,
         "experience": 0,
-        "status": "active"
+        "status": "out"
       },
       {
         "espn_id": "4683688",
@@ -1460,7 +1460,7 @@
         "weight_lb": 220.0,
         "age": 28,
         "experience": 7,
-        "status": "active"
+        "status": "out"
       },
       {
         "espn_id": "3138160",
@@ -1994,7 +1994,7 @@
         "weight_lb": 185.0,
         "age": 38,
         "experience": 18,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "6589",
@@ -2006,7 +2006,7 @@
         "weight_lb": 230.0,
         "age": 36,
         "experience": 15,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "3213",
@@ -2018,7 +2018,7 @@
         "weight_lb": 240.0,
         "age": 40,
         "experience": 20,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4703396",
@@ -2136,7 +2136,7 @@
         "jersey": "3",
         "height_in": 75.0,
         "weight_lb": 206.0,
-        "age": 23,
+        "age": 24,
         "experience": 2,
         "status": "active"
       },
@@ -2248,7 +2248,7 @@
         "weight_lb": 215.0,
         "age": 25,
         "experience": 5,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "5105553",
@@ -2296,7 +2296,7 @@
         "weight_lb": 220.0,
         "age": 32,
         "experience": 13,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4432639",
@@ -2394,7 +2394,7 @@
         "weight_lb": 200.0,
         "age": 22,
         "experience": 3,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4396993",
@@ -2442,7 +2442,7 @@
         "weight_lb": 190.0,
         "age": 34,
         "experience": 12,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "2580365",
@@ -2538,7 +2538,7 @@
         "weight_lb": 167.0,
         "age": 23,
         "experience": 0,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "4278355",
@@ -2586,7 +2586,7 @@
         "weight_lb": 240.0,
         "age": 29,
         "experience": 11,
-        "status": "day-to-day"
+        "status": "active"
       }
     ],
     "LAC": [
@@ -2636,7 +2636,7 @@
         "weight_lb": 192.0,
         "age": 26,
         "experience": 8,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "3064290",
@@ -2830,7 +2830,7 @@
         "weight_lb": 230.0,
         "age": 27,
         "experience": 9,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4397014",
@@ -2986,7 +2986,7 @@
         "weight_lb": 220.0,
         "age": 22,
         "experience": 2,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "3907498",
@@ -3048,7 +3048,7 @@
         "weight_lb": 206.0,
         "age": 23,
         "experience": 2,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4600663",
@@ -3252,7 +3252,7 @@
         "weight_lb": 206.0,
         "age": 23,
         "experience": 3,
-        "status": "day-to-day"
+        "status": "active"
       }
     ],
     "MIA": [
@@ -3472,7 +3472,7 @@
         "weight_lb": 211.0,
         "age": 20,
         "experience": 0,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "5082206",
@@ -3738,7 +3738,7 @@
         "weight_lb": 203.0,
         "age": 29,
         "experience": 9,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "4397002",
@@ -3798,7 +3798,7 @@
         "weight_lb": 169.0,
         "age": 26,
         "experience": 6,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4433247",
@@ -4100,7 +4100,7 @@
         "weight_lb": 284.0,
         "age": 26,
         "experience": 7,
-        "status": "active"
+        "status": "out"
       }
     ],
     "NY": [
@@ -4162,7 +4162,7 @@
         "weight_lb": 190.0,
         "age": 30,
         "experience": 9,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "2528426",
@@ -4512,7 +4512,7 @@
         "weight_lb": 240.0,
         "age": 24,
         "experience": 5,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "3133626",
@@ -4706,7 +4706,7 @@
         "weight_lb": 180.0,
         "age": 21,
         "experience": 2,
-        "status": "active"
+        "status": "out"
       },
       {
         "espn_id": "4432165",
@@ -4912,7 +4912,7 @@
         "weight_lb": 207.0,
         "age": 22,
         "experience": 4,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4351851",
@@ -5300,7 +5300,7 @@
         "weight_lb": 174.0,
         "age": 27,
         "experience": 8,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "4066399",
@@ -5348,7 +5348,7 @@
         "weight_lb": 249.0,
         "age": 29,
         "experience": 9,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4706557",
@@ -5398,7 +5398,7 @@
         "weight_lb": 209.0,
         "age": 27,
         "experience": 3,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "4433174",
@@ -5506,7 +5506,7 @@
         "weight_lb": 216.0,
         "age": 28,
         "experience": 3,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4898371",
@@ -5530,7 +5530,7 @@
         "weight_lb": 240.0,
         "age": 30,
         "experience": 11,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "5106058",
@@ -5822,7 +5822,7 @@
         "weight_lb": 220.0,
         "age": 25,
         "experience": 3,
-        "status": "active"
+        "status": "out"
       },
       {
         "espn_id": "4432586",
@@ -5942,7 +5942,7 @@
         "weight_lb": 253.0,
         "age": 31,
         "experience": 11,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "4395724",
@@ -6270,7 +6270,7 @@
         "weight_lb": 253.0,
         "age": 33,
         "experience": 15,
-        "status": "active"
+        "status": "out"
       },
       {
         "espn_id": "5142718",
