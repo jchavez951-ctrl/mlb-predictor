@@ -2,9 +2,9 @@
   "meta": {
     "source": "espn",
     "season": "2026-27",
-    "generated_at": "2026-12-29T17:56:25.127652+00:00",
+    "generated_at": "2026-12-30T17:39:15.978349+00:00",
     "team_count": 30,
-    "player_count": 529,
+    "player_count": 528,
     "failed_teams": [],
     "id_namespace": "espn_athlete_id"
   },
@@ -140,7 +140,7 @@
         "weight_lb": 224.0,
         "age": 27,
         "experience": 6,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "3146557",
@@ -164,7 +164,7 @@
         "weight_lb": 190.0,
         "age": 35,
         "experience": 14,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "4873201",
@@ -238,7 +238,7 @@
         "weight_lb": 188.0,
         "age": 24,
         "experience": 3,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5142621",
@@ -710,7 +710,7 @@
         "weight_lb": 210.0,
         "age": 24,
         "experience": 5,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "4701225",
@@ -806,7 +806,7 @@
         "weight_lb": 264.0,
         "age": 27,
         "experience": 8,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "5211176",
@@ -904,7 +904,7 @@
         "weight_lb": 215.0,
         "age": 27,
         "experience": 8,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4066650",
@@ -916,7 +916,7 @@
         "weight_lb": 250.0,
         "age": 29,
         "experience": 10,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "5242496",
@@ -1000,18 +1000,6 @@
         "weight_lb": 225.0,
         "age": 25,
         "experience": 7,
-        "status": "active"
-      },
-      {
-        "espn_id": "4397689",
-        "name": "Drew Peterson",
-        "short_name": "D. Peterson",
-        "position": "F",
-        "jersey": "13",
-        "height_in": 80.0,
-        "weight_lb": 205.0,
-        "age": 27,
-        "experience": 4,
         "status": "active"
       },
       {
@@ -1376,7 +1364,7 @@
         "weight_lb": 205.0,
         "age": 20,
         "experience": 2,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4278049",
@@ -1728,7 +1716,7 @@
         "weight_lb": 226.0,
         "age": 29,
         "experience": 10,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "4432166",
@@ -1872,7 +1860,7 @@
         "weight_lb": 236.0,
         "age": 22,
         "experience": 0,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "2990962",
@@ -1982,19 +1970,19 @@
         "weight_lb": 185.0,
         "age": 38,
         "experience": 18,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
-        "espn_id": "6589",
-        "name": "Draymond Green",
-        "short_name": "D. Green",
+        "espn_id": "6583",
+        "name": "Anthony Davis",
+        "short_name": "A. Davis",
         "position": "F",
-        "jersey": "23",
-        "height_in": 78.0,
-        "weight_lb": 230.0,
-        "age": 36,
+        "jersey": "",
+        "height_in": 82.0,
+        "weight_lb": 253.0,
+        "age": 33,
         "experience": 15,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "3213",
@@ -2006,7 +1994,7 @@
         "weight_lb": 240.0,
         "age": 40,
         "experience": 20,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4703396",
@@ -2057,18 +2045,6 @@
         "status": "out"
       },
       {
-        "espn_id": "4432171",
-        "name": "Moses Moody",
-        "short_name": "M. Moody",
-        "position": "G",
-        "jersey": "4",
-        "height_in": 77.0,
-        "weight_lb": 211.0,
-        "age": 24,
-        "experience": 6,
-        "status": "out"
-      },
-      {
         "espn_id": "2990969",
         "name": "Georges Niang",
         "short_name": "G. Niang",
@@ -2103,18 +2079,6 @@
         "age": 23,
         "experience": 4,
         "status": "active"
-      },
-      {
-        "espn_id": "3102531",
-        "name": "Kristaps Porzingis",
-        "short_name": "K. Porzingis",
-        "position": "C",
-        "jersey": "7",
-        "height_in": 86.0,
-        "weight_lb": 240.0,
-        "age": 31,
-        "experience": 12,
-        "status": "out"
       },
       {
         "espn_id": "4897262",
@@ -2236,7 +2200,7 @@
         "weight_lb": 215.0,
         "age": 25,
         "experience": 5,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5105553",
@@ -2248,7 +2212,7 @@
         "weight_lb": 198.0,
         "age": 23,
         "experience": 4,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4871144",
@@ -2502,7 +2466,7 @@
         "weight_lb": 245.0,
         "age": 32,
         "experience": 11,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4398207",
@@ -2550,7 +2514,7 @@
         "weight_lb": 235.0,
         "age": 23,
         "experience": 4,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4683935",
@@ -2624,7 +2588,7 @@
         "weight_lb": 192.0,
         "age": 26,
         "experience": 8,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "3064290",
@@ -2660,7 +2624,7 @@
         "weight_lb": 205.0,
         "age": 24,
         "experience": 6,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "3448",
@@ -2696,7 +2660,7 @@
         "weight_lb": 208.0,
         "age": 22,
         "experience": 0,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4396818",
@@ -2794,7 +2758,7 @@
         "weight_lb": 184.0,
         "age": 22,
         "experience": 0,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "5105817",
@@ -2818,7 +2782,7 @@
         "weight_lb": 230.0,
         "age": 27,
         "experience": 9,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4397014",
@@ -3556,7 +3520,7 @@
         "weight_lb": 221.0,
         "age": 31,
         "experience": 10,
-        "status": "out"
+        "status": "day-to-day"
       },
       {
         "espn_id": "2991043",
@@ -3604,7 +3568,7 @@
         "weight_lb": 180.0,
         "age": 24,
         "experience": 5,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4397114",
@@ -3872,7 +3836,7 @@
         "weight_lb": 215.0,
         "age": 27,
         "experience": 6,
-        "status": "active"
+        "status": "out"
       },
       {
         "espn_id": "4712862",
@@ -4028,7 +3992,7 @@
         "weight_lb": 218.0,
         "age": 28,
         "experience": 8,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4869780",
@@ -4682,7 +4646,7 @@
         "weight_lb": 180.0,
         "age": 21,
         "experience": 2,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "4432165",
@@ -4756,7 +4720,7 @@
         "weight_lb": 223.0,
         "age": 30,
         "experience": 11,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "2581018",
@@ -4804,7 +4768,7 @@
         "weight_lb": 270.0,
         "age": 32,
         "experience": 11,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "3904625",
@@ -4840,7 +4804,7 @@
         "weight_lb": 250.0,
         "age": 41,
         "experience": 24,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "4433144",
@@ -5192,7 +5156,7 @@
         "weight_lb": 280.0,
         "age": 22,
         "experience": 3,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "5217746",
@@ -5264,7 +5228,7 @@
         "weight_lb": 200.0,
         "age": 36,
         "experience": 15,
-        "status": "out"
+        "status": "active"
       },
       {
         "espn_id": "4279888",
@@ -5348,7 +5312,7 @@
         "weight_lb": 221.0,
         "age": 24,
         "experience": 2,
-        "status": "active"
+        "status": "day-to-day"
       }
     ],
     "SAC": [
@@ -5554,7 +5518,7 @@
         "weight_lb": 200.0,
         "age": 30,
         "experience": 7,
-        "status": "active"
+        "status": "day-to-day"
       }
     ],
     "SA": [
@@ -5712,7 +5676,7 @@
         "weight_lb": 180.0,
         "age": 30,
         "experience": 8,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "5101845",
@@ -5760,7 +5724,7 @@
         "weight_lb": 240.0,
         "age": 22,
         "experience": 4,
-        "status": "day-to-day"
+        "status": "active"
       }
     ],
     "TOR": [
@@ -5822,7 +5786,7 @@
         "weight_lb": 250.0,
         "age": 23,
         "experience": 0,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4432737",
@@ -5942,7 +5906,7 @@
         "weight_lb": 190.0,
         "age": 27,
         "experience": 7,
-        "status": "active"
+        "status": "day-to-day"
       },
       {
         "espn_id": "4432241",
@@ -6019,18 +5983,6 @@
         "status": "active"
       },
       {
-        "espn_id": "4683736",
-        "name": "Kobe Bufkin",
-        "short_name": "K. Bufkin",
-        "position": "G",
-        "jersey": "0",
-        "height_in": 76.0,
-        "weight_lb": 195.0,
-        "age": 23,
-        "experience": 4,
-        "status": "active"
-      },
-      {
         "espn_id": "4683766",
         "name": "Isaiah Collier",
         "short_name": "I. Collier",
@@ -6091,6 +6043,18 @@
         "status": "active"
       },
       {
+        "espn_id": "4590360",
+        "name": "Chucky Hepburn",
+        "short_name": "C. Hepburn",
+        "position": "G",
+        "jersey": "",
+        "height_in": 72.0,
+        "weight_lb": 193.0,
+        "age": 23,
+        "experience": 2,
+        "status": "active"
+      },
+      {
         "espn_id": "4433618",
         "name": "Harrison Ingram",
         "short_name": "H. Ingram",
@@ -6148,7 +6112,7 @@
         "weight_lb": 290.0,
         "age": 32,
         "experience": 13,
-        "status": "day-to-day"
+        "status": "out"
       },
       {
         "espn_id": "4065663",
@@ -6160,7 +6124,7 @@
         "weight_lb": 213.0,
         "age": 28,
         "experience": 9,
-        "status": "day-to-day"
+        "status": "active"
       },
       {
         "espn_id": "5041955",
@@ -6249,18 +6213,6 @@
         "status": "active"
       },
       {
-        "espn_id": "6583",
-        "name": "Anthony Davis",
-        "short_name": "A. Davis",
-        "position": "F",
-        "jersey": "23",
-        "height_in": 82.0,
-        "weight_lb": 253.0,
-        "age": 33,
-        "experience": 15,
-        "status": "active"
-      },
-      {
         "espn_id": "5142718",
         "name": "AJ Dybantsa",
         "short_name": "A. Dybantsa",
@@ -6295,6 +6247,18 @@
         "age": 34,
         "experience": 7,
         "status": "active"
+      },
+      {
+        "espn_id": "6589",
+        "name": "Draymond Green",
+        "short_name": "D. Green",
+        "position": "PF",
+        "jersey": "23",
+        "height_in": 78.0,
+        "weight_lb": 230.0,
+        "age": 36,
+        "experience": 15,
+        "status": "day-to-day"
       },
       {
         "espn_id": "5238230",
@@ -6333,6 +6297,18 @@
         "status": "active"
       },
       {
+        "espn_id": "4432171",
+        "name": "Moses Moody",
+        "short_name": "M. Moody",
+        "position": "G",
+        "jersey": "4",
+        "height_in": 77.0,
+        "weight_lb": 211.0,
+        "age": 24,
+        "experience": 6,
+        "status": "out"
+      },
+      {
         "espn_id": "5105841",
         "name": "Felix Okpara",
         "short_name": "F. Okpara",
@@ -6342,7 +6318,19 @@
         "weight_lb": 237.0,
         "age": 22,
         "experience": 0,
-        "status": "active"
+        "status": "day-to-day"
+      },
+      {
+        "espn_id": "3102531",
+        "name": "Kristaps Porzingis",
+        "short_name": "K. Porzingis",
+        "position": "C",
+        "jersey": "",
+        "height_in": 86.0,
+        "weight_lb": 240.0,
+        "age": 31,
+        "experience": 12,
+        "status": "out"
       },
       {
         "espn_id": "5144126",
